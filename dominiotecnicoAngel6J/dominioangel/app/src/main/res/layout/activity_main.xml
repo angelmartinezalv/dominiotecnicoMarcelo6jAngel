@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F0"
+    android:padding="0dp">
+
+    <!-- Header visual -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#1A1A2E">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mi App"
+            android:textColor="#E8D5B7"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+
+    <!-- Botones principales -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnMostrarLogin"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Iniciar Sesión"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A1A2E"
+            android:layout_marginEnd="8dp"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnMostrarRegistro"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Registro"
+            android:textColor="#1A1A2E"
+            android:backgroundTint="#E8D5B7"
+            android:layout_marginStart="8dp"
+            android:textAllCaps="false"/>
+
+    </LinearLayout>
+
+    <!-- Contenedor de fragments -->
+    <FrameLayout
+        android:id="@+id/contenedorFragments"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_margin="12dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"/>
+
+</LinearLayout>
